@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Dead Drop Guide
+## Notes: Step-by-step guide for C's Rogue chain (Horn of Xelthos -> Eye of Bhossca) with pickpocket buttons and Shortest Path routing.
+## Author: icouldonlygetthisname
+## Version: 1.0.0
+## OptionalDeps: ShortestPathForever
+## SavedVariablesPerCharacter: DeadDropGuideCharDB
+## IconTexture: Interface\Icons\INV_Misc_Bag_11
+## AddonCompartmentFunc: DeadDropGuide_OnAddonCompartmentClick
+
+DeadDropGuide.lua
